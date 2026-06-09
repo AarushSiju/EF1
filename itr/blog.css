@@ -1,0 +1,68 @@
+.navbar{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 5px 10px;
+        gap: 40px;
+        background-color: #7f6f6f;
+        color: rgb(255, 255, 255);
+}
+.body{
+    background-color: #a6a6a6;
+}
+.BlogSiteWelcome{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10px;
+    
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+
+}
+.blogTitle{
+    margin-top: 20px;
+    text-align: center;            
+  font-size: 28px;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 15px;
+  padding-left: 10px;
+  background-color: rgb(182, 148, 102);
+  width: 1015px;
+  height: 35px;
+}
+.blogContainer{
+  max-width: 900px;
+  margin-left: 170px;           
+  padding: 0 15px;  
+}
+
+.blogImage img {                  
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.blogContent {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ffffff;
+  margin-top: 15px;
+  padding-bottom: 15px;
+}
+
+.blogSection{
+    align-items: center;
+    background-color: rgb(111, 75, 24);
+    border-radius: 8px;
+}
+
+.blogImage1{
+    width: 1024px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+
+}
